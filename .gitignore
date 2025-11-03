@@ -41,7 +41,6 @@ sysinfo.txt
 [Aa]ssets/[Aa]ddressableAssetsData/*/*.cache
 [Aa]ssets/[Aa]ddressableAssetsData/*/*.hash
 [Aa]ssets/[Aa]ddressableAssetsData/*/*.json
-[Aa]ssets/[Aa]ddressableAssetsData/*/*.link.xml
 
 [Tt]emp/
 [Bb]in/
@@ -52,6 +51,7 @@ sysinfo.txt
 *.app
 *.exe
 *.dll
+!Assets/**/*.dll
 *.log
 
 *.prefab~
