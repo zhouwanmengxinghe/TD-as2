@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1725162998047513642}
   - component: {fileID: 5821059515529485735}
   - component: {fileID: 2373666483667605871}
+  - component: {fileID: 8968695242573136646}
   m_Layer: 0
   m_Name: mapcube
   m_TagString: Untagged
@@ -108,3 +109,16 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8968695242573136646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1765962204367286734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c889ff19ad645d44785420cc79282ae8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  buildanim: {fileID: 4350055426520205780, guid: f158787a1f5dabf4ca7ec35fd1a93e0b, type: 3}

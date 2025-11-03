@@ -3,7 +3,8 @@ using System;
 
 [System.Serializable]
 public class Wave  {
-    public GameObject enemyPrefab;
-    public int count;
-    public float rate;
+    // Single wave configuration: prefab, count, and spawn rate
+    public GameObject enemyPrefab; 
+    public int count; 
+    public float rate; // Delay between spawns (seconds)
 }
