@@ -227,10 +227,6 @@ public class AudioManager : MonoBehaviour
             return gameMusic3;
         }
  
-        if (p.Contains("/scenes/5-/") || p.Contains("/pre/5-city/"))
-        {
-            return gameMusic3;
-        }
         return null;
     }
 
@@ -241,7 +237,7 @@ public class AudioManager : MonoBehaviour
     
         if (n.Contains("mainmenu") || n.Contains("levelselect") || n.Contains("menu")) return false;
         
-        if (n == "2-gamescene" || n.StartsWith("2-") || n.StartsWith("3-") || n.StartsWith("4-") || n.StartsWith("5-") || n.Contains("map1") || n.Contains("map2") || n.Contains("map3")) return true;
+        if (n == "2-gamescene" || n.StartsWith("2-") || n.StartsWith("3-") || n.StartsWith("4-") ) return true;
         return false;
     }
 
@@ -250,7 +246,7 @@ public class AudioManager : MonoBehaviour
         if (string.IsNullOrEmpty(scenePath)) return false;
         string p = scenePath.Replace("\\", "/").ToLowerInvariant();
      
-        if (p.Contains("/scenes/2-gamescene/") || p.Contains("/scenes/3-/") || p.Contains("/scenes/4-/") || p.Contains("/scenes/5-/") || p.Contains("/pre/2-star/") || p.Contains("/pre/3-foest/") || p.Contains("/pre/4-dessert/") || p.Contains("/pre/5-city/"))
+        if (p.Contains("/scenes/2-gamescene/") || p.Contains("/scenes/3-/") || p.Contains("/scenes/4-/"))
         {
             return true;
         }
