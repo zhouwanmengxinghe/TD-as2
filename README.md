@@ -1,3 +1,5 @@
+English | [简体中文](README.zh-CN.md)
+
 # Player Guide (Tower Defense Game)
 ## Please set the game resolution to 1920x1080
 - Otherwise, the game page may display abnormally.
